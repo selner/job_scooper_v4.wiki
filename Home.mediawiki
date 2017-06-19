@@ -1,8 +1,0 @@
-Welcome to the job_scooper_v4 wiki!
-
-[[Adding a Specific Job Search to your Config.INI]]
-[[Configuration: Specifying Input Files]]
-[[Developers: Adding Support for a New Job Site]]
-[[Job Sites Supported by Jobs Scooper]]
-[[Setting Up Your Job Scooper Searches]]
-[[Tuning Your Search]]
